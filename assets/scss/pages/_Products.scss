@@ -1,0 +1,109 @@
+
+
+
+.product-photos{
+    background-color: $Neutral-0;
+}
+
+.product-photos img
+{   padding: 0 4px;
+    padding-bottom: 8px;
+    width:calc(100%/2);
+}
+
+
+.label img
+{ 
+   width: 64px;
+   height: auto;
+}
+
+
+.color-btn
+{
+    cursor: pointer;
+    font-weight: 500;
+    line-height: 1.5;
+    border:none;
+    background:none;
+}
+
+
+
+.size .btn
+{   
+    width: calc((100% - 16px)/3);
+    padding: 12px 24px;
+    font-weight: 700;
+    border-radius: 4px;
+    cursor: pointer;
+    border-color: $Neutral-300;
+    background-color: transparent;
+}
+
+.size .btn:hover
+{
+
+    border-color: $Neutral-600;
+    background-color: $Neutral-300;
+}
+
+
+.size p{
+    width: 100%;
+
+}
+
+.size-list
+
+{
+ width: 100%;
+
+}
+
+
+
+.btn-wrap button
+{
+    width: calc((100% - 8px)/2);
+    padding: 12px 82px;
+    border-radius: 4px;
+    cursor: pointer;
+    background-color: $Neutral-0;
+    color: $Neutral-black;
+
+
+
+    white-space: nowrap;
+    
+}
+
+
+
+.btn-wrap  .black
+{
+    background-color:$Neutral-black;
+    color: $Neutral-0;
+  
+
+}
+
+.btn-wrap button:hover
+{
+      /* background-color: $Neutral-black;
+      color: $Neutral-0; */
+      filter:invert(1);
+
+}
+
+
+.product-description p
+{
+  font-weight: 400;
+  color:$Neutral-600;
+
+}
+
+
+
+

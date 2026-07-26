@@ -1,0 +1,11 @@
+.breadcrumb-item + .breadcrumb-item::before
+{
+	content: "/";
+	padding: 0 12px;
+
+}
+
+.breadcrumb-item
+{
+	display: flex;
+}

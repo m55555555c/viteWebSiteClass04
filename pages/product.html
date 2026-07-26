@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <title>index</title>
+  </head>
+  <body>
+    <%- include('./layout/header'); -%>
+
+<!-- 首頁 所有商品 -->
+ <nav class="container mb-24">
+     <ol class="text-secondary d-flex">
+         <li class="breadcrumb-item">首頁</li>
+         <li class="breadcrumb-item fw-500">所有商品</li>
+     </ol>
+
+ </nav>
+
+
+
+
+    <div class="container mb-24">
+            <h3 class="h3 fw-700 text-primary">所有商品</h3>
+</div>
+
+
+<main class="container">
+        <!-- 所有商品列表&商品卡片 -->
+        <div class="row mb-48">
+            <!-- 商品列表 -->
+            <div class="col-2 category fw-500 d-sm-none">
+             <ul>
+                <li class="text-highlight">所有商品</li>
+                <li><a href="">慢跑鞋</a> </li>
+                <li><a href="">滑板鞋</a></li>
+                <li><a href="">厚底鞋</a></li>
+                <li><a href="">限定/聯名商品</a></li>
+             </ul>
+
+            </div>
+            <!-- 商品卡片 -->
+            <ul class="col-10 d-flex wrap col-sm-4">
+                <!-- row1 -->
+                <li class="product-item-3 product-sm-item-2">
+                    <a class="product-card" href="products.html">
+                      <img  src="../assets/images/image-1.png" alt="PLATFORM 404">
+                      <h6 class="h6 fw-700">PLATFORM 404</h6>
+                      <p class="md fw-500">2600$</p>
+                    </a>
+
+                
+                </li>
+
+                <li class="product-item-3 product-sm-item-2">
+                    <a class="product-card" href="products.html">
+                        <img src="../assets/images/product-2.png" alt="">
+                        <h6 class="h6 fw-700">VM 001</h6>
+                        <p class="md fw-500">2600$</p>
+
+                    </a>
+                    
+                </li>
+
+                 <li class="product-item-3 product-sm-item-2">
+                    <a class="product-card" href="products.html">
+                        <img src="../assets/images/product-3.png" alt="">
+                        <h6 class="h6 fw-700">Melty Kiss</h6>
+                         <p class="md fw-500">NT$4,000</p>
+
+                    </a>
+                    
+
+                 </li>
+                 
+                <!-- row2 -->
+                <li class="product-item-3 product-sm-item-2">
+                    <a class="product-card" href="products.html">
+                        <img  src="../assets/images/product-4.png" alt="PLATFORM 404">
+                        <h6 class="h6 fw-700">BOOMBLOK</h6>
+                        <p class="md fw-500">3200$</p>
+
+                    </a>
+                    
+                
+                </li>
+
+                <li class="product-item-3 product-sm-item-2">
+                    <a class="product-card" href="products.html">
+                        <img src="../assets/images/product-5.png" alt="BOOMBLOK">
+                        <h6 class="h6 fw-700">BOOMBLOK</h6>
+                        <p class="md fw-500">3200$</p>
+
+                    </a>
+                    
+
+                </li>
+
+                 <li class="product-item-3 product-sm-item-2">
+                    <a class="product-card" href="products.html">
+                        <img src="../assets/images/product-6.png" alt="R:UNER">
+                        <h6 class="h6 fw-700">R:UNER</h6>
+                        <p class="md fw-500">NT$4,000</p>
+
+                    </a>
+                    
+
+                 </li>
+                 
+                 <!-- row3 -->
+                <li class="product-item-3 product-sm-item-2">
+                    <a class="product-card" href="products.html">
+
+                        <img  src="../assets/images/product-7.png" alt="Sugar Snap">
+                        <h6 class="h6 fw-700">Sugar Snap</h6>
+                        <p class="md fw-500">3200$</p>
+                    </a>
+                    
+                
+                </li>
+
+                <li class="product-item-3 product-sm-item-2">
+                   <a class="product-card" href="products.html">
+                     <img src="../assets/images/product-8.png" alt="">
+                     <h6 class="h6 fw-700">BOOMBLOK</h6>
+                    <p class="md fw-500">3200$</p>
+                   </a> 
+                    
+
+                </li>
+
+                 <li class="product-item-3 product-sm-item-2">
+                   <a class="product-card" href="products.html">
+                     <img src="../assets/images/product-9.png" alt="Neofoam">
+                     <h6 class="h6 fw-700">Neofoam</h6>
+                     <p class="md fw-500">NT$4,000</p>
+                   </a> 
+                    
+
+                 </li>
+                 
+                 
+                
+                
+            
+            
+
+                
+
+
+
+
+
+
+            </ul>
+
+        </div>
+
+
+        <!-- 分頁 -->
+        <div class="pagination  wrap ">
+            <ul class="d-flex justify-center py-8 fw-400">
+                
+                <li><button class="btn  me-12"><i class="bi bi-chevron-compact-left"></i></button></li>
+                <li><button class="btn active">1</button></li>
+                <li><button class="btn">2</button></li>
+                <li><button class="btn">3</button></li>
+                <li><button class="btn">..</button></li>
+                <li><button class="btn  me-12">10</button></li>
+                <li><button class="btn"><i class="bi bi-chevron-right"></i></button></li>
+                
+
+            </ul>
+
+        </div>
+
+
+
+
+
+
+
+</main>
+
+
+
+    <%- include('./layout/footer'); -%>
+
+    <script type="module" src="../main.js"></script>
+  </body>
+</html>

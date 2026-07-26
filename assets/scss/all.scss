@@ -1,5 +1,24 @@
+@import './helper/variables';
+@import './helper/utils';
+@import './helper/typography';
+@import './helper/flex';
+@import './helper/spaceing';
+
+@import './base/reset';
+@import './base/base';
+
+@import './components/breadcrumb';
+@import'./components/buttons';
+
+
+
+
+
 @import './layout/header.scss';
 @import './layout/footer.scss';
 
 
 @import './pages/index.scss';
+@import'./pages/Product';
+@import'./pages/Products';
+@import'./pages/story';

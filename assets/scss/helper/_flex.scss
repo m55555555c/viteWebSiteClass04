@@ -1,0 +1,56 @@
+/* 工具 */
+
+
+.d-flex
+{
+	display: flex;
+}
+
+
+.align-center
+{
+	align-items: center;
+}
+
+.justify-center
+{
+	justify-content: center;
+}
+
+
+.text-align-center
+{
+  text-align: center;
+}
+
+.line-through
+{
+	text-decoration: line-through;
+}
+
+
+.wrap
+{  
+	flex-wrap: wrap;
+}
+
+
+@media (max-width: 767px)
+ {
+	.flex-sm-column {
+        flex-direction: column;
+    }
+
+	
+
+	.flex-sm-align-f-start
+	{
+		align-items: flex-start;
+	}
+
+
+}
+
+
+
+/* 工具 */
