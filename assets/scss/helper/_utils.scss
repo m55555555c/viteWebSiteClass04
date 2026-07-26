@@ -43,10 +43,14 @@
 
 }
 
-.width-100
+.col-6
 {
- width: 100%;
+	/* background: rgb(219, 219, 231); */
+	padding: 0 12px;
+	width:calc(100%/12*6);
+
 }
+
 
 .col-7
 {
@@ -79,7 +83,10 @@
 
 
 
-
+.width-100
+{
+ width: 100%;
+}
 
 
 
@@ -131,13 +138,6 @@
 }
 
 
-.sales-banner
-{
-    width: 100%;
-    height: auto;
-    background:#E8FEC5 ;
-}
-
 
 
 
@@ -187,11 +187,7 @@
 
 @media (max-width: 767px)
  {
-  .d-sm-none
-    {
-		display:none;
-	}
-
+  
 	.container
 	{
 		

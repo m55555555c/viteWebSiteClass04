@@ -1,0 +1,49 @@
+@mixin hero(
+    $image,
+    $height:600px,
+    $position:center,
+    
+){
+
+    position:relative;
+    min-height:$height;
+    background-image:url($image);
+    background-size:cover;
+    background-position:$position;
+    background-repeat:no-repeat;
+
+    @content;
+}
+
+
+
+@mixin button(
+    $bg,
+    $color,
+    $radius: 8px,
+    $padding: 12px 24px
+){
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: $padding;
+
+    border: none;
+    border-radius: $radius;
+
+    cursor: pointer;
+
+    background: $bg;
+    color: $color;
+
+    text-decoration: none;
+    transition: .3s;
+
+    &:hover{
+        opacity: .85;
+    }
+
+    @content;
+}
+

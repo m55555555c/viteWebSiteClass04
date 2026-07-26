@@ -5,7 +5,15 @@
 {
 	display: flex;
 }
+.d-none
+{
+	display: none;
+}
 
+.direction-colum
+{
+	flex-direction: column;
+}
 
 .align-center
 {
@@ -37,6 +45,11 @@
 
 @media (max-width: 767px)
  {
+
+	.d-sm-flex
+	{
+		display: flex;
+	}
 	.flex-sm-column {
         flex-direction: column;
     }
@@ -47,6 +60,18 @@
 	{
 		align-items: flex-start;
 	}
+
+	.d-sm-none
+    {
+		display:none;
+	}
+
+	.direction-sm-colum
+{
+	flex-direction: column;
+}
+
+
 
 
 }

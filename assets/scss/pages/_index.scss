@@ -1,3 +1,93 @@
-.index-title {
-  font-size: 100px;
+.hero-index
+{
+
+    @include hero(
+        "../images/banner.png",
+        800px,
+        center,
+        
+    ){
+
+        display:flex;
+        align-items:center;
+        justify-content:center;
+       
+        
+
+    }
+
 }
+
+
+.hero-index-contents
+{
+     
+} 
+
+
+.btn-mb-01{
+    @include button(
+        $primary-200,
+        $Neutral-900,
+        $radius:0px,
+    );
+    flex: 1;
+
+}
+
+
+.btn-mb-02{
+    @include button(
+        $primary-100,
+        $Neutral-900,
+        $radius:0px,
+    );
+    flex: 1;
+
+}
+
+
+
+.btn-primary{
+
+    @include button(
+        $primary-300,
+        $Neutral-900,
+        $radius:4px,
+    );
+
+}
+
+
+
+
+
+
+
+@media(max-width: 767px)
+ {
+    .hero-index
+{
+
+    @include hero(
+        "../images/banner-sm.png",
+        800px,
+        center,
+        
+    ){
+
+        display:flex;
+        align-items:center;
+        justify-content:center;
+        
+
+    }
+
+}
+
+   .hero-index h1
+   {
+    font-size: 48px;
+   }
+    
+ }

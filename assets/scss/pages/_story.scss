@@ -1,4 +1,4 @@
-.hero{   
+.hero-story{   
 	height:400px;
 	width: 100%;
 	text-align: center;
@@ -14,7 +14,7 @@
 
 
 
-.hero h1{
+.hero-story h1{
 	font-family: "Noto Sans TC", sans-serif;
 	font-weight: 700;
 	font-size: 40px;
@@ -29,7 +29,7 @@
 
 
 
-.hero p{
+.hero-story p{
 	font-family: "Noto Sans TC", sans-serif;
 	font-weight: 700;
 	font-size: 28px;
@@ -134,11 +134,6 @@ padding:24px;
 }
 
 
-.story-page {
-  a { display:block; }
-  hr{margin: 48px 0;}
-
-}
 
 
 // a{  display:block;}
@@ -188,7 +183,7 @@ padding:24px;
 
 @media(max-width: 767px)
  {
-	.hero
+	.hero-story
 	{
     background-repeat: no-repeat;
 	background-image: url(../images/hero.png);
@@ -197,7 +192,7 @@ padding:24px;
 	}
 
 
-	.hero h1
+	.hero-story h1
 	{
 	
 	font-size: 34px;
