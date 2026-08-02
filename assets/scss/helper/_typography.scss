@@ -14,7 +14,12 @@
 
 
 
-
+.h1
+{
+	line-height: 1.2;
+	letter-spacing: 0.05em;
+	font-size: 40px;
+}
 
 .h2
 {
@@ -57,6 +62,13 @@
 	line-height: 1.5;
 	letter-spacing: 0.05em;
 
+}
+
+.lg
+{
+	line-height: 1.5;
+	letter-spacing: 0.05em;
+	font-size: 20px;
 }
 
 
@@ -102,6 +114,11 @@
 	color:$primary-400;
 }
 
+.text-primary300
+{
+	color:$primary-300;
+}
+
 /* 字型顏色 */
 
 /* 字重 */
@@ -123,3 +140,44 @@
 
 
 /* 字重 */
+@media (max-width: 767px)
+ {
+
+.h2-sm
+{
+  	line-height: 1.2;
+	letter-spacing: 0.05em;
+	font-size: 32px;
+
+
+}
+
+
+.h4-sm
+{
+	line-height: 1.2;
+	letter-spacing: 0.05em;
+	font-size: 24px;
+
+}
+
+
+
+.h6-sm
+{
+	line-height: 1.2;
+	letter-spacing: 0.05em;
+	font-size: 16px;
+}
+
+.md-sm
+
+{
+	line-height: 1.5;
+	letter-spacing: 0.05em;
+	font-size: 16px;
+
+}
+
+
+ }

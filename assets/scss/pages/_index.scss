@@ -10,7 +10,8 @@
 
         display:flex;
         align-items:center;
-        justify-content:center;
+        justify-content:flex-start;
+        padding-left: 12%;
        
         
 
@@ -19,10 +20,86 @@
 }
 
 
-.hero-index-contents
+
+
+
+.hero-02-index
 {
-     
-} 
+    @include hero(
+        "../images/banner-co-branded.png",
+        780px,
+        center,
+        
+    ){
+
+        display:flex;
+        align-items:center;
+        justify-content:center;
+
+        &-title
+        {
+            position:relative;
+
+            // display:inline-block;
+
+    &::before{
+
+        content:"";
+
+        position:absolute;
+
+        width:40px;
+
+        aspect-ratio:1;
+
+        top:-32px;
+
+        left:-32px;
+
+        background:url("../images/star.svg")
+
+                   center/contain
+                   no-repeat;
+
+    }
+
+
+   
+        }
+
+      & p
+      {
+        position: relative;
+         &::after{
+
+        content:"";
+
+        position:absolute;
+
+        width: 101px;
+
+        aspect-ratio:1;
+
+        bottom:50px;
+
+        left:-32px;
+
+        background:url("../images/sparkle.svg")
+
+                   center/contain
+                   no-repeat;
+
+    }
+      }
+    
+
+        
+       
+        
+
+    }
+
+}
 
 
 .btn-mb-01{
@@ -59,6 +136,99 @@
 }
 
 
+.hot-product-image {
+  position: relative;
+}
+
+.hot-product-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.hot-product-badge {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+
+  padding: 8px 12px;
+  color: $primary-400;
+  background-color: $primary-100;
+}
+
+
+
+.category-card {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  }
+
+  
+  
+
+  .category-card-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: 2;
+
+  width: 100%;
+  padding: 12px;
+
+  color: $Neutral-0;
+  text-align: center;
+
+  transform: translate(-50%, -50%);
+}
+
+.category-card img {
+ 
+  object-fit: cover;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.category-card::before {
+  content: " ";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+
+  background-color: rgba(0, 0, 0, 0.4);
+}
+
+
+ .inspiration-grid {
+  display: grid;
+    grid-template-areas:
+    "item1 item2 item3 item4 item5 item5"
+    "item6 item6 item7 item8 item5 item5"
+    "item6 item6 item9 item10 item11 item12";
+
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  grid-template-rows: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+
+}
+
+.inspiration-1  { grid-area: item1; }
+.inspiration-2  { grid-area: item2; }
+.inspiration-3  { grid-area: item3; }
+.inspiration-4  { grid-area: item4; }
+.inspiration-5  { grid-area: item5; }
+.inspiration-6  { grid-area: item6; }
+.inspiration-7  { grid-area: item7; }
+.inspiration-8  { grid-area: item8; }
+.inspiration-9  { grid-area: item9; }
+.inspiration-10 { grid-area: item10; }
+.inspiration-11 { grid-area: item11; }
+.inspiration-12 { grid-area: item12; }
+
+
+
 
 
 
@@ -89,5 +259,75 @@
    {
     font-size: 48px;
    }
+
+
+   .hero-02-index
+{
+
+    @include hero(
+        "../images/banner-co-branded-sm.png",
+        450px,
+        center,
+        
+    ){
+
+        display:flex;
+        align-items:center;
+        justify-content:center;
+       
+        
+
+    }
+
+}
+
+
+
+.hot-products-row {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    overflow-y: hidden;
+
+    scroll-snap-type: x mandatory;
+  }
+
+  .hot-product-card {
+    flex: 0 0 80%;
+    scroll-snap-align: start;
+  }
+
+   .inspiration-grid {
+    display: flex;
+    align-items: flex-start; 
+    gap: 12px;
+
+    overflow-x: auto;
+    overflow-y: hidden;
+
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    aspect-ratio: auto;
+      
+  }
+  .inspiration-grid img {
+  flex: 0 0 80%;
+  width: 80%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  scroll-snap-align: start;
+}
+    .category-row {
+    margin: 0;
+    gap: 12px;
+  }
+
+  .category-row .col-sm-2 {
+    padding: 0;
+    width: calc((100% - 12px) / 2);
+  }
     
  }
+
+
+
